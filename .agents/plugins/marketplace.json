@@ -6822,11 +6822,11 @@
       "icon": "./plugins/angelon000/sonnaru-mcp/assets/logo.svg"
     },
     {
-      "name": "sponge",
+      "name": "oh",
       "displayName": "Sponge",
       "source": {
         "source": "local",
-        "path": "./plugins/hraness/product-skills/plugins/sponge"
+        "path": "./plugins/hraness/product-skills/plugins/oh"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -6834,7 +6834,7 @@
       },
       "category": "Tools & Integrations",
       "description": "Search, cite and annotate the articles and PDFs in your own Sponge reading library through its local CLI and MCP server.",
-      "icon": "./plugins/hraness/product-skills/plugins/sponge/assets/icon.png"
+      "icon": "./plugins/hraness/product-skills/plugins/oh/assets/icon.png"
     },
     {
       "name": "stalkchain",
